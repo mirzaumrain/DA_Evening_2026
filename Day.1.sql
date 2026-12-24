@@ -1,0 +1,12 @@
+-- Day1
+-- SELECT "walcome to MySQL" AS message;
+-- SELECT "MySQL" AS db,"SQL" AS lang;
+-- SELECT 100+200 AS total, 425*100/500 AS percent;
+-- SELECT version() AS version, current_date() AS today;
+-- SELECT "Umran" AS myname, 18 AS myage, "Malegaon" AS city;
+-- SELECT 5000 AS amount,5000*18/100 AS tax_amount,5000+0.18*5000 AS total_amount;
+-- SELECT 75+80+92+68+85 AS total, 75+80+92+68+85/5 AS average_valu;
+-- SELECT current_date() AS today,version() AS version;
+-- SELECT 12000*0.12 AS discount;
+-- SELECT "MY First Query"AS massage;
+-- SELECT 2000*0.18 AS GST
